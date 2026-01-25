@@ -1,4 +1,4 @@
-@import 'colors/one-dark.css';
+@import 'colors/elaine-colorscheme.css';
 /* * { all: initial; border-radius: 0px; } */
 * {
     border: none;
@@ -42,22 +42,22 @@ tooltip label {
 
 #workspaces button.active{
     background-color: @light2;
-    color: @bg0;
+    color: @dark1;
     min-width: 50px;
     transition: all 0.3s ease-in-out;
 }
 
 #workspaces button:hover{
     background-color: @light1;
-    color: @bg0;
+    color: @light1;
     border-radius: 16px;
     min-width: 50px;
     background-size: 400% 400%;
 }
 
 #workspaces button.urgent {
-    background-color: @light2;
-    color: @bg0;
+    background-color: @light1;
+    color: @dark1;
     border-radius: 16px;
     min-width: 50px;
     background-size: 400% 400%;
@@ -72,22 +72,5 @@ tooltip label {
     padding: 0 15px 0 15px;
     margin: 0 0 0 12px;
     border-radius: 50px;
-    /* border: 1px solid @bg1; */
     color: @light2;
 }
-/* 
-#clock {
-    color: @dark1;
-}
-
-#custom-notification {
-    color: @fg;
-}
-
-#pulseaudio {
-    color: @yellow;
-}
-
-#network {
-    color: @purple;
-} */
