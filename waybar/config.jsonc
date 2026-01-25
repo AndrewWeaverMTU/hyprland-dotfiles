@@ -1,12 +1,15 @@
 {
     "position": "top",
-    "margin-top": 15,
+    "margin-top": 2,
+    "margin-bottom": -10,
     "modules-left": [
         "clock",
-        "hyprland/workspaces"
+        "tray"
+        
     ],
     "modules-center": [
-        "tray"
+        // "tray"
+        "hyprland/workspaces"
     ],
     "modules-right": [
         "pulseaudio",
@@ -17,7 +20,9 @@
         "interval": 60,
         "format": "{:%I:%M%p}",
         "max-length": 25,
-        "timezone": "America/Detroit"
+        "timezone": "America/Detroit",
+        "tooltip": true,
+        "tooltip-format": "{:%A, %m/%d/%y}",
     },
     "ext/workspaces": {
         "persistent-workspaces": {
