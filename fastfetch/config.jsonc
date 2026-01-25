@@ -18,7 +18,7 @@
     }
   },
   "modules": [
-    "title",
+    // "title",
     "separator",
     "os",
     "host",
@@ -29,11 +29,11 @@
     "display",
     "de",
     "wm",
-    "wmtheme",
-    "theme",
-    "icons",
+    // "wmtheme",
+    // "theme",
+    // "icons",
     "font",
-    "cursor",
+    // "cursor",
     "terminal",
     "terminalfont",
     "cpu",
@@ -41,10 +41,10 @@
     "memory",
     "swap",
     "disk",
-    "localip",
+    // "localip",
     "battery",
     "poweradapter",
-    "locale",
+    // "locale",
     "break",
     // "colors"
   ]
